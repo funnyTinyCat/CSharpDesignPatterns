@@ -70,10 +70,20 @@
 // Console.WriteLine("Expected area should be 50");
 // Console.WriteLine($"Area of rectangle: {rect.Area}");
 
-using CSharpDesignPatterns.src.SOLID.L;
+// using CSharpDesignPatterns.src.SOLID.L;
 
-Shape rectangle = new Rectangle { Width = 5, Height = 4 };
-Console.WriteLine($"Area of rectangle: {rectangle.Area}");
+// Shape rectangle = new Rectangle { Width = 5, Height = 4 };
+// Console.WriteLine($"Area of rectangle: {rectangle.Area}");
 
-Shape square = new Square { SideLength = 5 };
-Console.WriteLine($"Area of square: {square.Area}");
+// Shape square = new Square { SideLength = 5 };
+// Console.WriteLine($"Area of square: {square.Area}");
+
+// using CSharpDesignPatterns.src.SOLID.I;
+
+// var circle = new Circle();
+// circle.Radius = 10;
+// Console.WriteLine($"Circle area: {circle.Area()}");
+
+using CSharpDesignPatterns.src.SOLID.D;
+
+var car = new Car(new Engine());
